@@ -65,7 +65,7 @@ IConfigurableElement
 * ModelElementBase
 * ModelDimension
 
-TODO: insert image ModelContracts.png
+![](https://github.com/quartz-software/kephas/blob/master/src/core/Documentation/ModelContracts.png)
 
 ## INamedElement
 This is the minimal interface a model element must implement.
