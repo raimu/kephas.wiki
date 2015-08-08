@@ -80,4 +80,10 @@ Some elements have the qualified name the same as their name, but others will us
 
 **FullQualifiedName:** the fully qualified name, starting from the root model space. The full name is built up of qualified names separated by "/". Examples:
 
-TODO: insert table
+| Full name                                                        | Meaning                  |
+| ---------------------------------------------------------------- | ------------------------ |
+| /                                                                | The root model space.    |
+| /^AppLayer                                                       | The AppLayer dimension.  |
+| /:Primitives:Kephas:Core:Main:Global/String                      | The String classifier within the :Primitives:Kephas:Core:Main:Global projection.  |
+| /:MyModel:MyCompany:Contacts:Main:Domain/Contact/Name            | The Name member of the Contact classifier within the :MyModel:MyCompany:Contacts:Main:Domain projection.  |
+| /:MyModel:MyCompany:Contacts:Main:Domain/Contact/Name/@Required  | the Required annotation of the Name member of the Contact classifier within the :MyModel:MyCompany:Contacts:Main:Domain projection.  |
